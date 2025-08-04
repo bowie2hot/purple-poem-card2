@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For JEREMIe 💜</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: radial-gradient(circle at top left, #30004b, #120016);
+      color: #fff;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "JEREMIe JEREMIe JEREMIe JEREMIe JEREMIe";
+      position: fixed;
+      top: 20%;
+      left: -10%;
+      font-size: 100px;
+      color: rgba(255, 255, 255, 0.03);
+      white-space: nowrap;
+      transform: rotate(-30deg);
+      z-index: 0;
+    }
+
+    .section {
+      min-height: 100vh;
+      padding: 80px 20px;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #e6ccff;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 1.7;
+      max-width: 800px;
+      margin: 0 auto 30px auto;
+      white-space: pre-line;
+    }
+
+    .highlight {
+      color: #ffd1ff;
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    button {
+      background: #d8b9ff;
+      color: #4b0082;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #c89df0;
+    }
+
+    #secretMessage {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #ffe6ff;
+      display: none;
+      font-style: italic;
+      border-top: 1px solid #d8b9ff;
+      padding-top: 15px;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Purple_Heart_Emoji_by_Apple.png/20px-Purple_Heart_Emoji_by_Apple.png') no-repeat center;
+      background-size: contain;
+      animation: floatHearts 15s linear infinite;
+      opacity: 0.5;
+      z-index: 0;
+    }
+
+    @keyframes floatHearts {
+      0% {
+        transform: translateY(100vh) scale(0.5);
+        opacity: 0;
+      }
+      25% {
+        opacity: 0.7;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.2);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating hearts -->
+  <div class="heart" style="left: 10%; animation-delay: 0s;"></div>
+  <div class="heart" style="left: 25%; animation-delay: 3s;"></div>
+  <div class="heart" style="left: 40%; animation-delay: 6s;"></div>
+  <div class="heart" style="left: 60%; animation-delay: 1s;"></div>
+  <div class="heart" style="left: 75%; animation-delay: 4s;"></div>
+  <div class="heart" style="left: 90%; animation-delay: 7s;"></div>
+
+  <!-- Background Audio -->
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2023/03/28/audio_b9e5720e57.mp3?filename=romantic-background-music-144199.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Section 1 -->
+  <section class="section">
+    <h1>To JEREMIe 💜</h1>
+    <p>
+I’ve heard your voice —  
+how it softly says, <span class="highlight">“Hey Mama,”</span>  
+and it feels like home.  
+
+Missing your contagious laughter that erupts while you scroll on facebook,  
+somehow making me forget how we are miles apart.  
+Your voice lives rent free in my head Mon amour,  
+My sweet gangster lol.  
+
+You say, <em>"I hate you,"</em>  
+and I smile,  
+because I could never.  
+
+Every almost,  
+every maybe,  
+pulls me closer  
+to becoming the version of me  
+that won’t disappear this time.  
+
+You are mine,  
+and oh how I just want you to actually kidnap me lol  
+to chase sunsets everywhere,  
+laughing away our pains and old shadows.  
+    </p>
+    <button onclick="showSecret()">For You 💜</button>
+    <div id="secretMessage">
+      <p>Even in silence, I carry you in my heart... always.</p>
+    </div>
+  </section>
+
+  <!-- Section 2 -->
+  <section class="section" style="background-color: rgba(255,255,255,0.05);">
+    <h1>Forever Yours,</h1>
+    <p><span class="highlight">Your Sunwie.</span></p>
+    <p style="font-size: 16px; font-style: italic;">— Until we chase sunsets together.</p>
+  </section>
+
+  <script>
+    function showSecret() {
+      const secret = document.getElementById('secretMessage');
+      if (secret.style.display === 'none' || secret.style.display === '') {
+        secret.style.display = 'block';
+      } else {
+        secret.style.display = 'none';
+      }
+    }
+  </script>
+
+</body>
+</html>
